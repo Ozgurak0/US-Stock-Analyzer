@@ -75,8 +75,8 @@ def render_backtest(symbol, load_data):
     fig = go.Figure()
     for label in ['Strateji','Al-tut']:
         fig.add_scatter(x=curve.index, y=curve[label], name=label)
-    fig.update_layout(template='plotly_dark', yaxis_title='Portföy değeri (USD)', height=450)
-    st.plotly_chart(fig)
+    fig.update_layout(yaxis_title='Portföy değeri (USD)', height=450)
+    st.plotly_chart(fig, theme="streamlit")
     st.caption(f'Al-tut en büyük düşüş: {r["benchmark_drawdown"]:.2%} | Piyasada kalınan süre: {r["exposure"]:.2%}')
     st.download_button('Test sonuçlarını CSV indir', curve.to_csv().encode('utf-8-sig'), file_name=f'{symbol}_backtest.csv', mime='text/csv')
     st.warning('Eğitim amaçlı tarihsel simülasyon. Düzeltilmiş fiyatlar, kesirli hisseler ve sabit maliyet varsayılır; vergi, nakit faizi ve ek kayma yoktur. Son pozisyon kapanış fiyatıyla değerlenir, zorunlu satış yapılmaz. Geçmiş performans geleceği garanti etmez.')

@@ -1,0 +1,16 @@
+QUANT US V3.2 — İki temalı responsive arayüz
+
+1. Önce mevcut proje klasörünün yedeğini alın.
+2. Bu ZIP'in içeriğini mevcut proje klasörüne kopyalayın; .streamlit ve assets klasörlerini de dahil edin. .venv ve yerel portföy kayıtlarınızı silmeyin.
+3. Terminalde çalışan Streamlit'i Ctrl+C ile durdurun.
+4. Gerekirse Streamlit sürümünü kontrol edin:
+   .\.venv\Scripts\python.exe -m streamlit version
+   1.54'ten eskiyse:
+   .\.venv\Scripts\python.exe -m pip install "streamlit>=1.54,<2"
+5. Başlatın:
+   .\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8505
+6. Sağ üst üç nokta → Theme/Tema → Dark veya Light seçin. Özel başlık görseli hemen değişmezse Ayarlar → Tema görünümünü yenile butonunu kullanın. Gerekirse tarayıcıyı yenileyin; bulut demo portföyü yeni oturumda sıfırlanabilir.
+7. Telefon görünümünde alt navigasyon; geniş ekranda sol navigasyon bulunur. Analiz ve Piyasalar menülerinde eski sekmeler alt seçim olarak korunur.
+8. Yerelde testten sonra GitHub'da app.py, design.py, market_dashboard.py, requirements.txt, .streamlit/config.toml ve assets klasörü içeriğini aynı dizin yapısıyla güncelleyin. Kişisel portföy dosyası, .venv ve secrets.toml yüklemeyin.
+
+Notlar: Koyu modun boğa görseli sağlanan referanstan kırpıldı. Açık modun yükselen piyasa grafiği dekoratif SVG'dir. Endeks ve takip kartlarının değerleri Yahoo Finance'dan çekilir; alınamazsa çizgi gösterilir. Günlük takip listesi yatırım önerisi değildir. Görsel referans piksel düzeyinde birebir kopyalanmamıştır; Streamlit'in yerleşik bileşenlerine uyarlanmıştır. Python sözdizimi, TOML, görsel dosyası, sentetik veriyle tüm sayfaların açılması ve navigasyon geri çağrıları kontrol edildi. Gerçek Streamlit tarayıcı/mobil ve canlı Yahoo Finance testleri bu ortamda yapılmadı.

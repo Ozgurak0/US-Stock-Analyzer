@@ -15,7 +15,7 @@ def add_forecast_overlay(fig, data, scenario):
 
     scenarios = [
         ("Iyimser senaryo", "optimistic", "#22C55E"),
-        ("Orta senaryo", "expected", "#22D3EE"),
+        ("Orta senaryo", "expected", "#477FBE"),
         ("Kotumser senaryo", "pessimistic", "#EF4444")
     ]
 
@@ -43,7 +43,7 @@ def add_forecast_overlay(fig, data, scenario):
             scenario["pessimistic"]
         ],
         fill="toself",
-        fillcolor="rgba(34,211,238,0.10)",
+        fillcolor="rgba(71,127,190,0.12)",
         line=dict(width=0),
         hoverinfo="skip",
         name="Senaryo araligi"
